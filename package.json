@@ -1,5 +1,5 @@
 {
-  "name": "curriculum-presentacion",
+  "name": "presentacion",
   "version": "0.1.0",
   "private": true,
   "description": "Proyecto estatico para generar un curriculum y una presentacion personal desde datos editables.",

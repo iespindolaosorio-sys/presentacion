@@ -1,4 +1,4 @@
-# Curriculum y presentacion
+# Presentacion
 
 Proyecto estatico para mantener tu informacion profesional en un solo lugar y generar:
 
